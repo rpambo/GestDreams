@@ -1,0 +1,16 @@
+/* Estilos para a navbar */
+
+.uk-navbar-nav li a {
+  text-transform: capitalize;
+}
+
+.uk-navbar-container {
+  background-color: white;
+}   
+
+.purple-button {
+  background-color: #6B4FA0;
+  border-radius: 50px;
+  color: white;
+  text-transform: capitalize;
+}

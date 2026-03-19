@@ -1,0 +1,51 @@
+:host {
+  display: block;
+}
+
+.uk-position-relative.uk-visible-toggle.uk-light {
+  max-width: 100vw;
+  max-height: calc(100vh - 80px); /* reduz para caber a navbar (ajuste conforme altura real) */
+  overflow: hidden;
+}
+
+.title{
+    font-size: 4.5rem;
+    font-weight: 500;
+    margin-bottom: 1rem !important;
+    line-height: 1;
+    color: white;
+}
+
+a{
+    border-radius: 50px;
+    font-family: 'sora', sans-serif;
+}
+.p7-button{
+    background-color: #6B4FA0 !important;
+    color: white !important;
+}
+
+.desciption{
+    font-size: 1.5rem;
+    color: white;
+    margin-bottom: 1.5rem !important;
+    max-width: 700px;;
+    margin: auto !important;
+    font-family:'Ubuntu', sans-serif;
+}
+
+.uk-slideshow-items li img {
+  width: 100%;
+  max-width: 100vw;
+  height: auto;
+  max-height: calc(100vh - 75px);
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+}
+
+.uk-slideshow-items li {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
