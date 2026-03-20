@@ -1,0 +1,95 @@
+.circle-highlight {
+  position: relative;
+  display: inline-block;
+  z-index: 1;
+}
+
+.circle-highlight::before,
+.circle-highlight::after {
+  content: "";
+  position: absolute;
+  top: -10%;
+  left: -10%;
+  width: 110%;
+  height: 100%;
+  border-radius: 50%;
+  z-index: -1;
+}
+
+/* linha principal */
+.circle-highlight::before {
+  border: 5px solid #27AE60;
+  transform: rotate(-3deg);
+}
+
+/* segunda linha (efeito desenhado) */
+.circle-highlight::after {
+  border: 1px solid #27AE60;
+  transform: rotate(3deg);
+}
+
+.back, .back-1, .back-2, .back-3, .back-4, .back-5{
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #F5F5F5;
+    color: white !important;
+    border-radius: 20px;
+}
+
+.back{
+    background-image: url(/assests/home/card-4.png);
+}
+
+.back-1{
+    background-image: url(/assests/home/card-5.png);
+}
+
+.back-2{
+    background-image: url(/assests/home/card-6.png);
+}
+
+.back-3{
+    background-image: url(/assests/home/card-7.png);
+}
+
+.back-4{
+    background-image: url(/assests/home/card-8.png);
+}
+
+.back-5{
+    background-image: url(/assests/home/card-9.png);
+}
+
+.uk-card-title{
+    color: white !important;
+    font-family: 'sora', sans-serif;
+    font-size: 1.5rem;
+}
+
+
+.description{
+    color: white !important;
+    font-family: 'ubuntu', sans-serif;
+    font-size: 1.2rem;
+}
+
+h2{
+    font-family: 'sora', sans-serif;
+    max-width: 550px;
+    font-size: 2rem;
+    font-weight: 550;
+}
+h3{
+    font-family: 'sora', sans-serif;
+    font-size: 1rem;
+    color: #fff !important;
+}
+p{
+    color: #fff;
+    font-family: 'ubuntu', sans-serif;
+    font-size: 1.2rem;
+}
+.title{
+    color: white !important;
+}

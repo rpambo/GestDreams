@@ -1,5 +1,31 @@
-:host {
-  display: block;
+.circle-highlight {
+  position: relative;
+  display: inline-block;
+  z-index: 1;
+}
+
+.circle-highlight::before,
+.circle-highlight::after {
+  content: "";
+  position: absolute;
+  top: -10%;
+  left: -10%;
+  width: 120%;
+  height: 120%;
+  border-radius: 50%;
+  z-index: -1;
+}
+
+/* linha principal */
+.circle-highlight::before {
+  border: 5px solid #6B4FA0;
+  transform: rotate(-3deg);
+}
+
+/* segunda linha (efeito desenhado) */
+.circle-highlight::after {
+  border: 1px solid #6B4FA0;
+  transform: rotate(3deg);
 }
 
 .uk-position-relative.uk-visible-toggle.uk-light {
@@ -19,7 +45,13 @@
 a{
     border-radius: 50px;
     font-family: 'sora', sans-serif;
+    text-transform: lowercase;
+    font-size: 1rem !important;
 }
+a::first-letter{
+    text-transform: uppercase;
+}
+
 .p7-button{
     background-color: #6B4FA0 !important;
     color: white !important;
@@ -38,14 +70,9 @@ a{
   width: 100%;
   max-width: 100vw;
   height: auto;
-  max-height: calc(100vh - 75px);
+  
   object-fit: contain;
   display: block;
   margin: 0 auto;
 }
 
-.uk-slideshow-items li {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
