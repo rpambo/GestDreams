@@ -1,25 +1,68 @@
 <nav class="uk-navbar-container"> 
     <div class="uk-container">
         <div class="uk-navbar">
-            <div class="uk-navbar-left">
+            <div class="uk-navbar-left uk-text-left">
                 <a class="uk-navbar-item uk-logo" href="#">
                     <img src="assests/logo/logo-gestdreams-original.svg" width="180" alt="">
                 </a>
             </div>
-            <div class="uk-navbar-center">
-                <ul class="uk-navbar-nav">
-                    <li><a href="#">GestDreams</a></li>
-                    <li><a href="#">Sobre nós</a></li>
-                    <li><a href="#">Serviços</a></li>
-                    <li><a href="#">P7</a></li>
+            <div class="uk-navbar-right uk-visible@m">
+              <ul class="uk-navbar-nav">
+                    <li><a [routerLink]="'/sobre-a-gestdreans'">Sobre nós</a></li>
+                    <li><a [routerLink]="'/empresa'">Para empresas</a></li>
+                    <li><a [routerLink]="'/sobre-a-gestdreans'">Blog</a></li>
                     <li><a href="#">Onda branca</a></li>
-                </ul>
-            </div>
-            <div class="uk-navbar-right">
-                <div class="uk-navbar-item">
-                    <a href="" class="uk-button purple-button btn-blue-alive" >Fale conosco</a>
+                </ul>  
+              <div class="uk-navbar-item">
+                    <a href="" class="uk-button purple-button btn-blue-alive" >Entre em contacto</a>
                 </div>
+                
+            </div>
+
+            <div class="uk-navbar-right uk-hidden@m">
+                <a class="uk-navbar-toggle" uk-toggle="target: #offcanvas-nav" style="color: #6B4FA0; font-family: 'sora'; font-size: 1rem;">
+                    Menu <span style="color: #6B4FA0; font-weight: bold;" class="uk-icon" uk-icon="icon: more-vertical"></span> 
+                </a>
             </div>
         </div>
     </div>
 </nav>
+
+<!-- Offcanvas para mobile -->
+<div id="offcanvas-nav" uk-offcanvas="mode: reveal; overlay: true">
+  <div class="uk-offcanvas-bar back-canva" style="background-color: #6B4FA0;">
+
+    <!-- Botão de fechar -->
+    <button class="uk-offcanvas-close" style="color: #FFF;" type="button" uk-close></button>
+
+    <!-- Menu principal -->
+    <ul class="uk-nav uk-nav-default" uk-nav>
+      <!-- Sobre a Onda Branca -->
+      <li><a style="color:#FFF;" [routerLink]="['']">Home</a></li>
+      <li><a style="color:#FFF;" >GestDreams</a></li>
+      <li><a style="color:#FFF;" href="">Comunidade</a></li>
+      <li><a style="color:#FFF;" href="javascript:void(0)">Agenda</a></li>
+    </ul>
+    <hr>
+    <h3 style="color: #FFF; margin: 5px; font-size: 16px;">Siga-nos nas redes sociais</h3>
+    <hr>
+    <!-- Lista vertical de ícones com texto -->
+    <ul class="uk-list uk-list-divider uk-margin-small-top">
+      <li>
+        <a href="javascript:void(0)" target="_blank" style="color: #FFF; font-size: 16px;">
+          <i class="fab fa-facebook"></i> Facebook
+        </a>
+      </li>
+      <li>
+        <a href="javascript:void(0)" target="_blank" style="color: #FFF; font-size: 16px;">
+          <i class="fab fa-instagram"></i> Instagram
+        </a>
+      </li>
+      <li>
+        <a href="javascript:void(0)" target="_blank" style="color: #FFF; font-size: 16px;">
+          <i class="fab fa-linkedin"></i> Linkedin
+        </a>
+      </li>
+    </ul>
+  </div>
+</div>

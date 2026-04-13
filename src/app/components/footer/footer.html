@@ -3,7 +3,60 @@
   href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
 />
 
-<div class="uk-section uk-padding-remove-bottom" style="background-color: #272727;">
+<style>
+.footer-section {
+  background: linear-gradient(160deg, #1d1f2a 0%, #232635 38%, #272727 100%);
+  color: #ffffff;
+  padding: 2.5rem 0 1rem;
+  border-top: 8px solid #27ae60;
+}
+.footer-section a {
+  color: #b1eab3;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+.footer-section a:hover {
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+.footer-section h3 {
+  color: #f3f4ff;
+  font-weight: 700;
+  margin-bottom: 0.85rem;
+}
+.footer-section .uk-nav-default li a {
+  padding: 0.125rem 0;
+  display: inline-block;
+}
+.footer-section .uk-card {
+  background: rgba(2, 12, 26, 0.1);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 16px;
+  padding: 1rem;
+}
+.footer-section .social-icons a {
+  margin-right: 0.7rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.08);
+}
+.footer-bottom {
+  background-color: #1c7d45;
+  color: #ffffff;
+  padding: 10px 0;
+  margin-top: 1rem;
+  font-size: 0.85rem;
+}
+.footer-bottom a {
+  color: #ffffff;
+  font-weight: 600;
+}
+</style>
+
+<div class="uk-section footer-section">
   <div class="uk-container uk-container-large">
     <div class="uk-child-width-1-4@m uk-child-width-1-4@s uk-child-width-1-4@l  uk-grid uk-margin-small-bottom">
 
@@ -14,10 +67,10 @@
           <p class="uk-text-meta uk-margin-remove-top text-right">
             Copyright © 2024 GestDreams. Todos os direitos reservados.
           </p>
-          <div class="uk-margin-small-bottom">
-          <a href="#"><i class="fab fa-facebook uk-margin-right" style="font-size: 1.5rem; color: #27AE60;"></i></a>
-          <a href="#"><i class="fab fa-instagram uk-margin-right" style="font-size: 1.5rem; color: #27AE60;"></i></a>
-          <a href="#"><i class="fab fa-linkedin" style="font-size: 1.5rem; color: #27AE60"></i></a>
+          <div class="uk-margin-small-bottom social-icons">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook" style="color: #27AE60;"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram" style="color: #27AE60;"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin" style="color: #27AE60"></i></a>
         </div>
         </div>
       </div>
@@ -46,9 +99,9 @@
         <h3>Contacto</h3>
     
         <ul class="uk-nav uk-nav-default" style="font-size: 1rem;">
-          <li class="uk-flex"> <a href=""><i class="fa fa-phone uk-margin-small-right"></i> (+244) 945 348 723</a> </li>
-          <li class="uk-flex"> <a href=""><i class="fa fa-email uk-margin-small-right"></i> geral@gestdream.com</a> </li>
-          <li class="uk-flex"> <a href=""><i class="fa fa-location uk-margin-small-right"></i>Angola, Luanda na rua Comandante Gika, Nº62 ( adjacente ao Hotel Alvalade)</a> </li>
+          <li class="uk-flex"> <a href="tel:+244945348723"><i class="fas fa-phone-alt uk-margin-small-right"></i> (+244) 945 348 723</a> </li>
+          <li class="uk-flex"> <a href="mailto:geral@gestdream.com"><i class="fas fa-envelope uk-margin-small-right"></i> geral@gestdream.com</a> </li>
+          <li class="uk-flex"> <a href="https://www.google.com/maps/search/Angola,+Luanda+Comandante+Gika,+N%C2%BA62" target="_blank"><i class="fas fa-map-marker-alt uk-margin-small-right"></i> Angola, Luanda na rua Comandante Gika, Nº62 (adjacente ao Hotel Alvalade)</a> </li>
         </ul>
       </div>
     </div>

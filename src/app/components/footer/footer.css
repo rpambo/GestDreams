@@ -17,3 +17,15 @@ p{
     font-size: .8rem;
     color: white;
 }
+
+@media (min-width: 344px) and (max-width: 768px){
+    .uk-container-large{
+        text-align: center !important;
+    }
+    .uk-nav{
+        display: inline-block;
+    }
+    .uk-nav li {
+        text-align: center;
+    }
+}

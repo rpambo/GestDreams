@@ -64,15 +64,11 @@
 
 h2{
     font-family: 'sora', sans-serif;
-    max-width: 550px;
-    font-size: 2rem;
-    font-weight: 550;
+    font-size: 1.5rem;
+    text-align: center;
+    font-weight: 600;
 }
-h3{
-    font-family: 'sora', sans-serif;
-    font-size: 1rem;
-    color: #6B4FA0 !important;
-}
+
 p{
     color: #272727;
     font-family: 'ubuntu', sans-serif;
@@ -102,4 +98,14 @@ a::first-letter{
 }
 .uk-slidenav-next{
     color: #6B4FA0 !important;
+}
+
+img{
+    width: 80%;
+}
+
+@media (min-width: 344px) and (max-width: 767px) {
+    .conteudo{
+        text-align: center;
+    }
 }

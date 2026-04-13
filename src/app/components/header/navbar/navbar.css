@@ -1,7 +1,10 @@
 /* Estilos para a navbar */
 
 .uk-navbar-nav li a {
-  text-transform: capitalize;
+  text-transform: none !important;
+  font-family: 'sora', sans-serif;
+  font-size: 1.1rem;
+  color: #272727;
 }
 
 .uk-navbar-container {
@@ -10,9 +13,12 @@
 
 .purple-button {
   background-color: #6B4FA0;
-  border-radius: 50px;
+  border-radius: 10px;
   color: white;
-  text-transform: capitalize;
+  text-transform: lowercase;
+}
+.purple-button::first-letter {
+  text-transform: uppercase !important;
 }
 
 .btn-blue-alive:hover {
@@ -58,4 +64,49 @@
     #004a9e
   );
   background-size: 300% 100%;
+}
+
+
+/* Dividers no menu principal */
+#offcanvas-nav .uk-nav > li {
+  border-bottom: 1px solid #e5e5e5;
+  padding-bottom: 8px;
+  margin-bottom: 8px;
+}
+
+#offcanvas-nav .uk-nav > li:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+hr{
+  border-bottom: 1px solid #FFF; /* mesma cor */
+  margin-bottom: 0;
+}
+
+/* Dividers na lista de redes sociais */
+#offcanvas-nav .uk-list-divider > li {
+  border-bottom: 1px solid #FFF; /* mesma cor */
+  padding-bottom: 6px;
+  margin-bottom: 6px;
+}
+
+
+#offcanvas-nav {
+  display: none;
+}
+
+.uk-offcanvas-bar {
+  visibility: hidden;
+}
+
+.uk-offcanvas.uk-open .uk-offcanvas-bar {
+  visibility: visible;
+}
+
+@media (min-width:344px) and (max-width: 768px) {
+  .uk-logo{
+    width: 160px !important;
+  }
 }

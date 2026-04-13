@@ -1,0 +1,88 @@
+.back, .back-1, .back-2{
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #F5F5F5;
+    color: white !important;
+    border-radius: 20px;
+}
+
+.back{
+    background-image: url(/assests/home/card-10.png);
+}
+
+.back-1{
+    background-image: url(/assests/home/card-11.png);
+}
+
+.back-2{
+    background-image: url(/assests/home/card-12.png);
+}
+
+
+.circle-highlight {
+  position: relative;
+  display: inline-block;
+  z-index: 1;
+}
+
+.circle-highlight::before,
+.circle-highlight::after {
+  content: "";
+  position: absolute;
+  top: -10%;
+  left: -10%;
+  width: 110%;
+  height: 100%;
+  border-radius: 50%;
+  z-index: -1;
+}
+
+/* linha principal */
+.circle-highlight::before {
+  border: 5px solid #6B4FA0;
+  transform: rotate(-3deg);
+}
+
+/* segunda linha (efeito desenhado) */
+.circle-highlight::after {
+  border: 1px solid #6B4FA0;
+  transform: rotate(3deg);
+}
+
+h2{
+    font-family: 'sora', sans-serif;
+    max-width: 550px;
+    font-size: 2rem;
+    font-weight: 550;
+}
+h3{
+    font-family: 'sora', sans-serif;
+    font-size: 1rem;
+    color: #6B4FA0 !important;
+}
+
+.uk-card-default{
+
+    border-radius: 20px;
+    background-color: white;
+}
+
+.uk-card-title{
+    margin: 0;
+    color: #fff;
+}
+.number{
+    font-size: 2rem;
+    color: #d8d8d8;
+}
+
+.uk-card-title{
+    font-size: 1.3rem !important;
+    font-family: 'sora', sans-serif;
+}
+
+.desc{
+    font-size: .8rem;
+    font-family: 'Ubunto', sans-serif;
+}

@@ -1,0 +1,94 @@
+.title {
+    font-size: 2rem;
+    font-family: 'Sora', 'Poppins', 'Segoe UI', sans-serif;
+    color: #272727;
+    text-transform: none;
+    line-height: 1.4;
+    font-weight: 600;
+}
+
+.conteudo{
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.missao-section {
+    background: linear-gradient(150deg, #fdfcff 0%, #f4f4ff 45%, #f0f1ff 100%);
+    box-shadow: inset 0 0 0 1px rgba(107, 79, 160, 0.06), inset 0 40px 80px rgba(107, 79, 160, 0.03);
+    position: relative;
+    overflow: hidden;
+}
+
+.missao-section::after {
+    content: "";
+    position: absolute;
+    top: -40px;
+    left: -40px;
+    width: 320px;
+    height: 320px;
+    background: radial-gradient(circle at 30% 30%, rgba(107, 79, 160, 0.16), transparent 65%);
+    filter: blur(4px);
+    z-index: 0;
+}
+
+.missao-section::before {
+    content: "";
+    position: absolute;
+    bottom: -50px;
+    right: -50px;
+    width: 280px;
+    height: 280px;
+    background: radial-gradient(circle at 40% 40%, rgba(29, 120, 185, 0.14), transparent 62%);
+    filter: blur(3px);
+    z-index: 0;
+}
+
+.desc {
+    color: #272727;
+    font-size: 1rem;
+    font-family: 'Ubuntu', 'Segoe UI', sans-serif;
+    margin-top: 20px;
+}
+
+.cards-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.cards-bg {
+  position: absolute;
+  top: 50%;
+  left: 15%;
+  right: 15%;
+  width: 70%;
+  transform: translateY(-50%);
+  height: 120%;  /* faixa fina que passa pelo meio */
+  background: #6b4fa018;
+  z-index: 0;
+}
+
+.uk-card-title{
+    font-size: 1.3rem;
+    margin: 0 !important;
+    color: #272727 !important;
+    font-family: 'sora', sans-serif !important;
+    font-weight: 600;
+    margin-top: 20px !important;
+}
+
+.uk-card{
+    border: 1px solid #d8d8d8;
+    position: relative;
+    z-index: 1; /* para ficar acima da faixa de fundo */
+    padding: 15px;
+    text-align: left !important;
+}
+
+.slog{
+    font-size: 1rem;
+    color: #272727;
+    font-family: 'Ubuntu', 'Segoe UI', sans-serif;
+    margin-top: 0;
+    text-transform: uppercase;
+}
+

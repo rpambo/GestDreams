@@ -1,17 +1,19 @@
 import { Component } from '@angular/core';
 import { Navbar } from '../../components/header/navbar/navbar';
 import { SectionHeader } from '../../components/header/section-header/section-header';
-import { WhatWeDoSection } from '../../components/what-we-do-section/what-we-do-section';
-import { P7Section } from '../../components/p7-section/p7-section';
-import { ImpactSection } from '../../components/impact-section/impact-section';
 import { Confianca } from '../../components/confianca/confianca';
-import { CtaHome } from "../../components/cta-home/cta-home";
 import { Footer } from "../../components/footer/footer";
+import { WhatWeDoSection } from "../../components/what-we-do-section/what-we-do-section";
+import { OndaSection } from "../../components/onda-section/onda-section";
+import { ComoComecar } from "../../components/como-comecar/como-comecar";
+import { Fazemos } from '../../components/fazemos/fazemos';
+import { Founder } from "../../components/founder/founder";
+import { Feq } from "../../components/feq/feq";
 
 @Component({
   selector: 'app-home',
   standalone: true,
-  imports: [Navbar, SectionHeader, WhatWeDoSection, P7Section, ImpactSection, Confianca, CtaHome, Footer],
+  imports: [Navbar, SectionHeader, Confianca, Footer, WhatWeDoSection, OndaSection, ComoComecar, Fazemos, Founder, Feq],
   templateUrl: './home.component.html',
   styleUrl: './home.component.css'
 })

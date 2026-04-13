@@ -1,0 +1,46 @@
+.uk-heading-medium {
+    font-family: 'sora', sans-serif;
+    font-size: 2rem;
+    font-weight: 600;
+}
+.uk-text-lead {
+    font-family: 'ubuntu', sans-serif;
+    font-size: 1.2rem;
+    color: #555;
+    margin-top: 10px;
+}
+.uk-text-small {
+    font-family: 'ubuntu', sans-serif;
+    font-size: 0.9rem;
+    color: #777;
+    margin-top: 5px;
+}
+.uk-accordion-title {
+    font-family: 'sora', sans-serif;
+    font-size: 1rem;
+    color: #333;
+}
+
+.uk-accordion-content {
+    font-family: 'ubuntu', sans-serif;
+    font-size: 1rem;
+    color: #8f8f8f;
+    margin-top: 10px;
+}
+
+.uk-accordion-default li {
+    border: 1px solid #e0e0e0;
+    border-radius: 5px !important;
+}
+
+/* Faz o título parecer flex sem mexer no mecanismo do UIkit */
+.uk-accordion-title {
+    position: relative; /* necessário para o ícone do UIkit */    
+}
+
+span[uk-accordion-icon] {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+}

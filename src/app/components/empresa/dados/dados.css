@@ -1,0 +1,97 @@
+.back, .back-1, .back-2{
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #F5F5F5;
+    color: white !important;
+    border-radius: 20px;
+}
+
+.back{
+    background-image: url(/assests/home/card-1.png);
+}
+
+.back-1{
+    background-image: url(/assests/home/card-2.png);
+}
+
+.back-2{
+    background-image: url(/assests/home/card-3.png);
+}   
+
+.uk-card-title{
+    color: #272727 !important;
+    font-family: 'sora', sans-serif;
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-top: 0;
+}
+
+
+h2{
+    font-family: 'sora', sans-serif;
+    font-size: 1.5rem;
+    text-align: center;
+    font-weight: 600;
+}
+
+p{
+    color: #272727;
+    font-family: 'ubuntu', sans-serif;
+    font-size: 1.2rem;
+}
+
+.uk-card{
+    padding: 10px;
+}
+
+.description{
+    color: #272727 !important;
+    font-family: 'ubuntu', sans-serif;
+    font-size: .9rem;
+}
+
+.img-icon{
+    width: 80px !important;
+    margin: 0;
+}
+
+a{
+    border-radius: 10px;
+    font-family: 'sora', sans-serif;
+    text-transform: lowercase;
+    font-size: 1rem !important;
+}
+a::first-letter{
+    text-transform: uppercase;
+}
+.p7-button{
+    background-color: #6B4FA0 !important;
+    color: white !important;
+}
+.bnt-saiba{
+    border: 1px solid #6B4FA0 !important;
+    color: #6B4FA0 !important;
+}
+
+.uk-slidenav-previous{
+    color: #6B4FA0 !important;
+}
+.uk-slidenav-next{
+    color: #6B4FA0 !important;
+}
+
+img{
+    width: 80%;
+}
+
+.conteudo{
+    max-width: 750px !important;
+    margin: auto !important;
+}
+
+@media (min-width: 344px) and (max-width: 767px) {
+    .conteudo{
+        text-align: center;
+    }
+}

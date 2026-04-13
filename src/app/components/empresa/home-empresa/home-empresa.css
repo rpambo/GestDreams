@@ -1,0 +1,31 @@
+.back{
+    background: linear-gradient(to bottom, #6B4FA0, #9C86D1);
+}
+span{
+    color: #272727;
+    font-family: 'sora', sans-serif;
+    font-weight: bold;
+}
+.title{
+    font-size: 2.5rem;
+    color: white;
+    margin-bottom: 1.5rem !important;
+    font-family:'Ubuntu', sans-serif;
+    font-weight: bold;  
+}
+.desc{
+    font-size: 1.5rem;
+    color: white;
+    margin-bottom: 1.5rem !important;
+    max-width: 700px;;
+    margin: auto !important;
+    font-family:'Ubuntu', sans-serif;
+}
+
+.uk-button-primary{
+    background-color: #272727;
+    color: #fff;
+    font-family: 'sora', sans-serif;
+    border-radius: 10px;
+    font-size: 1.2rem !important;
+}
