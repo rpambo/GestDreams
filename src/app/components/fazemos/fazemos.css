@@ -25,19 +25,20 @@ h2{
 }
 
 img{
-  border-top-left-radius: 20px;
-  border-top-right-radius: 20px;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
 }
 
-a{
+.uk-button-primary{
     font-family: 'sora', sans-serif;
     font-size: 1rem;
-    padding: 10px 20px;
+    padding: 7px 30px;
     border-radius: 10px;
     background-color: #fafafa;
     color: #272727;
     text-transform: lowercase;
 }
+
 a::first-letter{
     text-transform: uppercase;
 }
@@ -79,14 +80,18 @@ a::first-letter{
 
 /* Verso */
 .flip-card-back {
-    background: #6B4FA0;
-    color: #fff;
+    background: #fff;
+    color: #272727;
     transform: rotateY(180deg);
     display: flex;
-    align-items: center;
     justify-content: center;
-    padding: 20px;
+    align-items: center;
     text-align: center;
+}
+
+.flip-card-back p {
+    font-size: 1rem;
+    font-family: 'ubunto', sans-serif;
 }
 
 /* Imagem */
@@ -94,4 +99,11 @@ a::first-letter{
     width: 100%;
     height: 180px;
     object-fit: cover;
+}
+
+.button-card{
+    background-color: #6B4FA0 !important;
+    color: #fff;
+    font-size: .9rem;
+    border-radius: 5px;
 }

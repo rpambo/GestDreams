@@ -6,11 +6,29 @@
     font-family: 'sora', sans-serif;
 }
 
+.onda-text {
+    font-size: 95px;
+    font-weight: 900;
+    line-height: 0.9;
+    background: linear-gradient(45deg, #6B4FA0, #9C86D1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    opacity: 0.15;
+}
+
 p{
     font-size: 1rem;
     color: #555;
     line-height: 1.6;
     margin-bottom: 20px;
     font-family: 'ubuntu', sans-serif;
-    font-weight: 450;
+}
+
+.uk-button-primary{
+    background-color: #6B4FA0;
+    color: #fff;
+    font-family: 'sora', sans-serif;
+    border-radius: 10px;
+    font-size: 1.2rem !important;
+    padding: 7px 30px;
 }

@@ -57,10 +57,11 @@ p{
 }
 
 a{
-    border-radius: 10px;
+    border-radius: 5px;
     font-family: 'sora', sans-serif;
     text-transform: lowercase;
     font-size: 1rem !important;
+    background-color: #6B4FA0 !important;
 }
 a::first-letter{
     text-transform: uppercase;

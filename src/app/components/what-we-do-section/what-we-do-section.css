@@ -22,3 +22,36 @@
     font-family: 'ubuntu', sans-serif;
     font-style: italic;
 }
+
+.hero-slider {
+    position: relative;
+    overflow: hidden; /* evita vazamentos estranhos */
+}
+
+.hero-slider::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to right,
+        #000000a7 0%,
+        #00000085 30%,
+        rgba(0, 0, 0, 0) 100%
+    );
+    z-index: 1;
+}
+
+/* Garante que o conteúdo fica por cima do degradê */
+.hero-slider .uk-section {
+    position: relative;
+    z-index: 2;
+}
+
+.uk-button-primary{
+    background-color: #fff;
+    color: #272727;
+    font-family: 'sora', sans-serif;
+    border-radius: 5px;
+    font-size: 1.2rem !important;
+    padding: 7px 30px;
+}

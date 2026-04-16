@@ -1,0 +1,72 @@
+.conteudo {
+    max-width: 950px;
+    margin: 0 auto;
+}
+label{
+    color: white;
+    font-family: 'sora', sans-serif;
+    font-weight: 600;
+    font-size: .8rem;
+}
+label::after{
+    content: '*';
+    color: red;
+}
+input, select, textarea{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: 'ubuntu', sans-serif;
+    font-size: 1rem;
+}
+
+input:focus, select:focus, textarea:focus{
+    border-color: #6B4FA0;
+    outline: none;
+}
+.uk-checkbox{
+    width: auto;
+    margin-right: 10px;
+}
+
+.privicy-note{
+    color: #fff;
+    font-family: 'ubuntu', sans-serif;
+    font-size: .9rem;
+    margin-top: 10px;
+}
+
+.title{
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #fff;
+    margin-bottom: 20px;
+    font-family: 'sora', sans-serif;
+    text-transform: uppercase;
+}
+
+.desc{
+    font-size: 1.2rem;
+    color: #fff;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    font-family: 'ubuntu', sans-serif;
+}
+
+.uk-button{
+    background-color: #dd9b02 !important;
+    color: white !important;
+    border-radius: 10px;
+    font-family: 'sora', sans-serif;
+    text-transform: lowercase;
+    font-size: 1rem !important;
+}
+.uk-button::first-letter{
+    text-transform: uppercase;
+}
+
+a{
+    color: #fbb001;
+    text-decoration: underline;
+}

@@ -1,0 +1,26 @@
+.title{
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 20px;
+    font-family: 'sora', sans-serif;
+}
+
+p{
+    font-size: 1rem;
+    color: #272727;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    font-family: 'ubuntu', sans-serif;
+}
+
+.conteudo{
+    max-width: 950px;
+    margin: 0 auto;
+}
+.founder{
+    color: #272727;
+    font-family: 'sora', sans-serif;
+    font-weight: 600;
+    font-size: 1.2rem;
+}

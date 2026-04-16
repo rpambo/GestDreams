@@ -1,0 +1,102 @@
+h1{
+    font-family: 'Sora', sans-serif;
+    font-size: 1.5rem;
+    color: white;
+    font-weight: 200;
+}
+
+.bg{
+    background: linear-gradient(45deg, #6B4FA0, #9C86D1, #6B4FA0, #9C86D1);
+    color: white;
+}
+
+.desc-icon{
+    font-family: 'Sora', sans-serif;
+    font-size: 1rem;
+    margin: 0;
+}
+
+.uk-icon{
+    background-color: #fff;
+    border-radius: 50px;
+    color: #6B4FA0;
+    padding: 10px;
+}
+
+.destaque{
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+p{
+    font-family: 'Ubuntu', sans-serif;
+    font-size: 1rem;
+    color: #fff;
+    line-height: 1.6;
+}
+
+input, textarea{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #6B4FA0;
+    border-radius: 5px;
+    font-family: 'Ubuntu', sans-serif;
+    background-color: transparent;
+    color: #fff;
+}
+
+input::placeholder, textarea::placeholder{
+    color: #fafafa;
+}
+
+h2{
+    font-family: 'Sora', sans-serif;
+    font-size: 2rem;
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+input:focus, textarea:focus{
+    border-color: #fff;
+    outline: none;
+    background-color: transparent;
+    color: #fff;
+}
+
+input[type="submit"]{
+    background-color: #6B4FA0;
+    color: #fff;
+    font-family: 'Sora', sans-serif;
+    border-radius: 10px;
+    font-size: 1.2rem !important;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    width: auto;
+}
+
+input[type="submit"]:hover{
+    background-color: #5a3e7a;
+}
+
+label{
+    font-family: 'Sora', sans-serif;
+    font-size: 1rem;
+    color: #fff;
+    margin-bottom: 5px;
+    display: block;
+}
+
+label::after{
+    content: '*';
+    color: red;
+}
+
+.uk-card{
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.uk-card-body{
+    background-color: #9d86d189;
+}

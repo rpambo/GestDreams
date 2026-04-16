@@ -1,32 +1,22 @@
-.title{
-    font-size: 2.8rem;
-    font-weight: 500;
-    line-height: 1.5;
-    color: white;
+.back{
+    background: linear-gradient(to bottom, #6B4FA0, #9C86D1);
 }
 
-a{
-    border-radius: 10px;
+span{
+    color: #272727;
     font-family: 'sora', sans-serif;
-    text-transform: lowercase;
-    font-size: 1rem !important;
-}
-a::first-letter{
-    text-transform: uppercase;
+    font-weight: bold;
 }
 
-.p7-button{
-    background-color: #fff !important;
-    color: #6B4FA0 !important;
+.title{
+    font-size: 2.5rem;
+    color: white;
+    margin-bottom: 1.5rem !important;
+    font-family:'Ubuntu', sans-serif;
+    font-weight: bold;  
 }
 
-.bnt-saiba{
-  background-color: transparent !important;
-  border: 1px solid #fff;
-  color: #fff;
-}
-
-.desciption{
+.desc{
     font-size: 1.5rem;
     color: white;
     margin-bottom: 1.5rem !important;
@@ -35,28 +25,40 @@ a::first-letter{
     font-family:'Ubuntu', sans-serif;
 }
 
-
-@media (min-width: 768px) and (max-width: 1024px) {
-  .uk-slidershow, .uk-slideshow-items {
-    min-height: 55vh !important;
-  }
-
-  .title{
-    font-size: 3.5rem;
-  }
+.uk-button-primary{
+    background-color: #272727;
+    color: #fff;
+    font-family: 'sora', sans-serif;
+    border-radius: 10px;
+    font-size: 1.2rem !important;
+    padding: 7px 30px;
 }
 
-@media (min-width: 344px) and (max-width:767px) {
-  .uk-slidershow, .uk-slideshow-items {
-    min-height: 45vh !important;
-  }
-  .title{
-    font-size: 2rem;
-  }
-  .desciption{
-    font-size: 1.2rem;
-  }
-  .uk-button{
-    font-size: .7rem !important;
-  }
+.hero-slider {
+    position: relative;
+}
+
+.hero-slider::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to right,
+        #6B4FA0 0%,
+        #816fab 30%,
+        rgba(0, 0, 0, 0) 100%
+    );
+    z-index: 1;
+}
+
+/* Garante que o conteúdo fica por cima do degradê */
+.hero-slider .uk-position-center-left {
+    position: relative;
+    z-index: 2;
+}
+
+h5{
+    color: #272727;
+    font-family: 'sora', sans-serif;
+    font-weight: 500;
 }
