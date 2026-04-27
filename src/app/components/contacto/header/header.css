@@ -100,3 +100,47 @@ label::after{
 .uk-card-body{
     background-color: #9d86d189;
 }
+
+.uk-checkbox{
+    width: auto;
+    margin-right: 10px;
+}
+
+.uk-checkbox:checked{
+    background-color: #6B4FA0;
+    border-color: #6B4FA0;
+}
+
+.privicy-note{
+    color: #fff;
+    font-family: 'ubuntu', sans-serif;
+    font-size: .7rem;
+    margin-top: 10px;
+}
+
+a{
+    color: #fbb001;
+    text-decoration: underline;
+}
+
+input::placeholder, textarea::placeholder{
+    color: #fff;
+    opacity: 0.3;
+}
+
+.social-icons{
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.social-icons a{
+    transition: all 0.3s ease;
+    background-color: #fbb001;
+    color: #fff;
+}
+
+.social-icons a:hover{
+    color: #fbb001;
+    background-color: transparent;
+}
