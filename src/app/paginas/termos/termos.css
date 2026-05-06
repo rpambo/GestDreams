@@ -1,0 +1,40 @@
+h2{
+    font-family: 'sora', sans-serif !important;
+    font-weight: 600;
+}
+
+h3{
+    font-family: 'sora', sans-serif;
+    font-weight: 500;
+}
+p, ul{
+    color: #212121 !important;
+}
+
+@media (max-width: 768px) {
+    .uk-background-cover {
+    height: 200px !important; /* ajusta conforme o design */
+    background-position: center;
+    border-radius: 10px;
+    margin-bottom: 0;
+  }
+  p, li{
+    font-size: 16px;
+    text-align: left;
+  }
+  .titulo-principal{
+    display: block;
+  }
+  h2, .destaque{
+    font-size: 1.6rem !important;
+  }
+
+  .titulo-principal .linha{
+    width: 25%;
+    animation: growMobile 2s infinite alternate;
+  }
+}
+
+p{
+  font-family: "Urbanist", sans-serif;
+}

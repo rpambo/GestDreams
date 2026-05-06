@@ -1,18 +1,18 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { Palestra } from './palestra';
+import { PoliticaDePrivacidade } from './politica-de-privacidade';
 
-describe('Palestra', () => {
-  let component: Palestra;
-  let fixture: ComponentFixture<Palestra>;
+describe('PoliticaDePrivacidade', () => {
+  let component: PoliticaDePrivacidade;
+  let fixture: ComponentFixture<PoliticaDePrivacidade>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [Palestra]
+      imports: [PoliticaDePrivacidade]
     })
     .compileComponents();
 
-    fixture = TestBed.createComponent(Palestra);
+    fixture = TestBed.createComponent(PoliticaDePrivacidade);
     component = fixture.componentInstance;
     fixture.detectChanges();
   });

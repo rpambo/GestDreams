@@ -1,21 +1,7 @@
-h3{
-    font-family: 'sora', sans-serif;
-    font-size: 1.3rem;
-    color: #e5e5e5;
-}
-
-ul li, ul li a {
-    font-family: 'ubunto', sans-serif;
-    color: #e5e5e5;
-}
-
-ul li a:hover{
-    color: #27AE60;
-}
 
 p{
     font-size: .8rem;
-    color: white;
+    color: #272727;
 }
 
 @media (min-width: 344px) and (max-width: 768px){
