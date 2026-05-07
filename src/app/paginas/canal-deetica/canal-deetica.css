@@ -1,0 +1,46 @@
+.conteudo {
+    width: 950px;
+    margin: 0 auto;
+}
+
+.title{
+    font-family: 'sora', sans-serif !important;
+    font-weight: 600;
+    font-size: 2rem;
+}
+
+.uk-subnav{
+    background-color: #f0f0f0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding:  5px 0;
+    border-radius: 10px;
+    width: 360px !important;
+    margin: 20px auto;
+}
+
+/* estado normal */
+.uk-subnav li a {
+    color: #272727;
+    font-family: 'sora', sans-serif;
+    font-size: 1rem;
+    padding: 10px 20px;
+    margin: 0;
+    border-radius: 10px;
+    text-transform: capitalize;
+}
+
+/* EMPRESA (primeiro item ativo) */
+.uk-subnav li:first-child.uk-active a {
+    background-color: #6B4FA0; /* lilás */
+    color: #fff !important;
+}
+
+/* INDIVÍDUO (segundo item ativo) */
+.uk-subnav li:nth-child(2).uk-active a {
+    background-color: rgb(184, 84, 84);
+    color: #fff !important;
+}
+
+p{
+    margin: 0;
+}

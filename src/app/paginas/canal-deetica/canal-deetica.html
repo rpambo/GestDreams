@@ -1,0 +1,28 @@
+<app-navbar></app-navbar>
+<div class="uk-section " style="background-color: #fafafa;">
+    <div class="uk-container">
+        <div class="conteudo">
+            <div class="uk-flex uk-flex-middle uk-flex-column uk-text-center">
+                <div>
+                    <h2 class="title">Sugestões e Reclamações</h2>
+                </div>
+                <div>
+                    <ul class="uk-subnav uk-subnav-pill" uk-switcher="animation: uk-animation-fade">
+                        <li><a href="#">Sugestões</a></li>
+                        <li><a href="#">Reclamações</a></li>
+                    </ul>
+                    <div class="uk-switcher uk-text-left uk-margin">
+                        <div >
+                            <app-sugestao></app-sugestao>
+                        </div>
+                        <div>
+                            <app-reclamacao></app-reclamacao>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+</div>
+<app-footer></app-footer>

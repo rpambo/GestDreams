@@ -2,16 +2,19 @@
     max-width: 950px;
     margin: 0 auto;
 }
+
 label{
     color: white;
     font-family: 'sora', sans-serif;
     font-weight: 600;
     font-size: .8rem;
 }
+
 label::after{
     content: '*';
     color: red;
 }
+
 input, select, textarea{
     width: 100%;
     padding: 10px;
@@ -55,15 +58,65 @@ input:focus, select:focus, textarea:focus{
 }
 
 .uk-button{
-    background-color: #dd9b02 !important;
-    color: white !important;
+    background: linear-gradient(
+        90deg,
+        #dd9b02,
+        #f2b705,
+        #ffd24d,
+        #dd9b02
+    );
+
+    background-size: 300% 100%;
     border-radius: 10px;
-    font-family: 'sora', sans-serif;
+    color: white !important;
+    font-family: 'Sora', sans-serif;
     text-transform: lowercase;
     font-size: 1rem !important;
+    border: none;
+    padding: 7px 30px;
+    transition: all 0.3s ease;
+    animation: gradientMove 7s ease-in-out infinite;
 }
+
 .uk-button::first-letter{
     text-transform: uppercase;
+}
+
+/* Hover branco */
+.uk-button:hover{
+
+    background: linear-gradient(
+        90deg,
+        #ffffff,
+        #f2f2f2,
+        #e6e6e6,
+        #ffffff
+    );
+
+    background-size: 300% 100%;
+
+    color: #111 !important;
+
+    box-shadow:
+        0 0 15px rgba(255,255,255,0.6),
+        0 0 30px rgba(255,255,255,0.3);
+
+    transform: translateY(-2px);
+}
+
+/* Movimento do gradiente */
+@keyframes gradientMove {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
 }
 
 a{

@@ -24,11 +24,67 @@ p{
     font-family: 'ubuntu', sans-serif;
 }
 
-.uk-button-primary{
-    background-color: #6B4FA0;
-    color: #fff;
-    font-family: 'sora', sans-serif;
-    border-radius: 10px;
-    font-size: 1.2rem !important;
-    padding: 7px 30px;
+.purple-button {
+  background: linear-gradient(
+    90deg,
+    #7B2CBF,
+    #9D4EDD,
+    #C77DFF,
+    #E0AAFF,
+    #7B2CBF
+  );
+
+  background-size: 300% 100%;
+  border-radius: 10px;
+  color: white;
+  text-transform: lowercase;
+  font-family: 'Sora', sans-serif;
+  font-size: 1.1rem !important;
+  border: none;
+  transition: all 0.3s ease;
+  padding: 7px 30px;
+}
+
+.purple-button::first-letter {
+  text-transform: uppercase !important;
+}
+
+/* Hover usando o estilo da primeira animação */
+.purple-button:hover {
+
+  background: linear-gradient(
+    90deg,
+    #5A189A,
+    #7B2CBF,
+    #9D4EDD,
+    #C77DFF,
+    #5A189A
+  );
+
+  background-size: 300% 100%;
+
+  color: #fff !important;
+
+  box-shadow:
+    0 0 15px rgba(199, 125, 255, 0.7),
+    0 0 30px rgba(157, 78, 221, 0.5);
+
+  transform: translateY(-2px);
+
+  animation: gradientMove 7s ease-in-out infinite;
+}
+
+/* Movimento do gradiente */
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
 }

@@ -12,7 +12,7 @@ h1{
 
 .desc-icon{
     font-family: 'Sora', sans-serif;
-    font-size: 1rem;
+    font-size: .78rem;
     margin: 0;
 }
 
@@ -75,8 +75,63 @@ input[type="submit"]{
     width: auto;
 }
 
+input[type="submit"]{
+  background: linear-gradient(
+    90deg,
+    #7B2CBF,
+    #9D4EDD,
+    #C77DFF,
+    #E0AAFF,
+    #7B2CBF
+  );
+
+  background-size: 300% 100%;
+  border-radius: 10px;
+  color: white;
+  font-family: 'Sora', sans-serif;
+  font-size: 1.1rem !important;
+  border: none;
+  padding: 10px 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  animation: gradientMove 7s ease-in-out infinite;
+}
+
+/* Hover */
 input[type="submit"]:hover{
-    background-color: #5a3e7a;
+  background: linear-gradient(
+    90deg,
+    #5A189A,
+    #7B2CBF,
+    #9D4EDD,
+    #C77DFF,
+    #5A189A
+  );
+
+  background-size: 300% 100%;
+
+  color: #fff !important;
+
+  box-shadow:
+    0 0 15px rgba(199, 125, 255, 0.7),
+    0 0 30px rgba(157, 78, 221, 0.5);
+
+  transform: translateY(-2px);
+}
+
+/* Movimento do gradiente */
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
 }
 
 label{

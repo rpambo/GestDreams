@@ -7,6 +7,7 @@
     height: 250px;
     position: relative;
     overflow: hidden;
+    background-attachment: fixed;
 }
 
 .title{
@@ -32,12 +33,28 @@
     content: "";
     position: absolute;
     inset: 0;
-    background: linear-gradient(
-        to right,
-        #000000a7 0%,
-        #00000085 30%,
-        rgba(0, 0, 0, 0) 100%
-    );
+
+    background:
+        linear-gradient(
+            to right,
+            rgba(0, 0, 0, 0.75) 0%,
+            rgba(0, 0, 0, 0.55) 30%,
+            rgba(0, 0, 0, 0.25) 55%,
+            rgba(0, 0, 0, 0) 100%
+        ),
+
+        radial-gradient(
+            circle at top left,
+            rgba(255,255,255,0.06),
+            transparent 25%
+        ),
+
+        radial-gradient(
+            circle at bottom left,
+            rgba(255,255,255,0.04),
+            transparent 30%
+        );
+
     z-index: 1;
 }
 
@@ -48,10 +65,62 @@
 }
 
 .uk-button-primary{
-    background-color: #fff;
-    color: #272727;
-    font-family: 'sora', sans-serif;
-    border-radius: 5px;
+    background: linear-gradient(
+        90deg,
+        #ffffff,
+        #f2f2f2,
+        #dcdcdc,
+        #ffffff
+    );
+
+    background-size: 300% 100%;
+
+    color: #111;
+    font-family: 'Sora', sans-serif;
+    border-radius: 10px;
     font-size: 1.2rem !important;
     padding: 7px 30px;
+    border: 1px solid #e0e0e0;
+    transition: all 0.3s ease;
+
+    animation: gradientMove 6s ease-in-out infinite;
+}
+
+/* Hover vira o estilo escuro */
+.uk-button-primary:hover{
+
+    background: linear-gradient(
+        90deg,
+        #111111,
+        #1f1f1f,
+        #2d2d2d,
+        #111111
+    );
+
+    background-size: 300% 100%;
+
+    color: #fff !important;
+
+    box-shadow:
+        0 0 15px rgba(0,0,0,0.6),
+        0 0 30px rgba(0,0,0,0.3);
+
+    transform: translateY(-2px);
+
+    animation: gradientMove 6s ease-in-out infinite;
+}
+
+/* Movimento do gradiente */
+@keyframes gradientMove {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
 }

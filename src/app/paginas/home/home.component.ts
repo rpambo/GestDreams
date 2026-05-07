@@ -8,7 +8,7 @@ import { OndaSection } from "../../components/onda-section/onda-section";
 import { ComoComecar } from "../../components/como-comecar/como-comecar";
 import { Fazemos } from '../../components/fazemos/fazemos';
 import { Founder } from "../../components/founder/founder";
-import { Feq } from "../../components/feq/feq";
+import { Feq } from "../../components/faq/feq/feq";
 import { Meta, Title } from '@angular/platform-browser';
 
 @Component({

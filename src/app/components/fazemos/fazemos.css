@@ -28,19 +28,65 @@ img{
   border-top-left-radius: 8px;
   border-top-right-radius: 8px;
 }
-
 .uk-button-primary{
-    font-family: 'sora', sans-serif;
-    font-size: 1rem;
-    padding: 7px 30px;
+    background: linear-gradient(
+        90deg,
+        #ffffff,
+        #f2f2f2,
+        #dcdcdc,
+        #ffffff
+    );
+
+    background-size: 300% 100%;
+
+    color: #111;
+    font-family: 'Sora', sans-serif;
     border-radius: 10px;
-    background-color: #fafafa;
-    color: #272727;
-    text-transform: lowercase;
+    font-size: 1.2rem !important;
+    padding: 7px 30px;
+    border: 1px solid #e0e0e0;
+    transition: all 0.3s ease;
+
+    animation: gradientMove 6s ease-in-out infinite;
 }
 
-a::first-letter{
-    text-transform: uppercase;
+/* Hover vira o estilo escuro */
+.uk-button-primary:hover{
+
+    background: linear-gradient(
+        90deg,
+        #111111,
+        #1f1f1f,
+        #2d2d2d,
+        #111111
+    );
+
+    background-size: 300% 100%;
+
+    color: #fff !important;
+
+    box-shadow:
+        0 0 15px rgba(0,0,0,0.6),
+        0 0 30px rgba(0,0,0,0.3);
+
+    transform: translateY(-2px);
+
+    animation: gradientMove 6s ease-in-out infinite;
+}
+
+/* Movimento do gradiente */
+@keyframes gradientMove {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
 }
 
 .flip-card {
@@ -101,9 +147,67 @@ a::first-letter{
     object-fit: cover;
 }
 
-.button-card{
-    background-color: #6B4FA0 !important;
-    color: #fff;
-    font-size: .9rem;
-    border-radius: 5px;
+.purple-button {
+  background: linear-gradient(
+    90deg,
+    #7B2CBF,
+    #9D4EDD,
+    #C77DFF,
+    #E0AAFF,
+    #7B2CBF
+  );
+
+  background-size: 300% 100%;
+  border-radius: 10px;
+  color: white;
+  text-transform: lowercase;
+  font-family: 'Sora', sans-serif;
+  font-size: 1.1rem !important;
+  border: none;
+  transition: all 0.3s ease;
+  padding: 7px 30px;
+}
+
+.purple-button::first-letter {
+  text-transform: uppercase !important;
+}
+
+/* Hover usando o estilo da primeira animação */
+.purple-button:hover {
+
+  background: linear-gradient(
+    90deg,
+    #5A189A,
+    #7B2CBF,
+    #9D4EDD,
+    #C77DFF,
+    #5A189A
+  );
+
+  background-size: 300% 100%;
+
+  color: #fff !important;
+
+  box-shadow:
+    0 0 15px rgba(199, 125, 255, 0.7),
+    0 0 30px rgba(157, 78, 221, 0.5);
+
+  transform: translateY(-2px);
+
+  animation: gradientMove 7s ease-in-out infinite;
+}
+
+/* Movimento do gradiente */
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
 }

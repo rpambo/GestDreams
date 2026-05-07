@@ -1,0 +1,132 @@
+.conteudo {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.desc{
+    font-size: 1.2rem;
+    color: #272727;
+    line-height: 1.6;
+    font-family: 'ubuntu', sans-serif;
+    text-align: center;
+}
+
+label{
+    color: #272727;
+    font-family: 'sora', sans-serif;
+    font-weight: 600;
+    font-size: .8rem;
+}
+label::after{
+    content: '*';
+    color: red;
+}
+input, select, textarea{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: 'ubuntu', sans-serif;
+    font-size: 1rem;
+}
+
+input:focus, select:focus, textarea:focus{
+    border-color: #6B4FA0;
+    outline: none;
+}
+.uk-checkbox{
+    width: auto;
+    margin-right: 10px;
+}
+
+.privicy-note{
+    color: #272727;
+    font-family: 'ubuntu', sans-serif;
+    font-size: .9rem;
+    margin-top: 10px;
+}
+
+.title{
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #272727;
+    margin-bottom: 20px;
+    font-family: 'sora', sans-serif;
+    text-transform: uppercase;
+}
+
+.desc{
+    font-size: 1.2rem;
+    color: #272727;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    font-family: 'ubuntu', sans-serif;
+}
+
+.uk-button{
+    background: linear-gradient(
+        90deg,
+        #dd9b02,
+        #f2b705,
+        #ffd24d,
+        #dd9b02
+    );
+
+    background-size: 300% 100%;
+    border-radius: 10px;
+    color: white !important;
+    font-family: 'Sora', sans-serif;
+    text-transform: lowercase;
+    font-size: 1rem !important;
+    border: none;
+    padding: 7px 30px;
+    transition: all 0.3s ease;
+    animation: gradientMove 7s ease-in-out infinite;
+}
+
+.uk-button::first-letter{
+    text-transform: uppercase;
+}
+
+/* Hover branco */
+.uk-button:hover{
+
+    background: linear-gradient(
+        90deg,
+        #ffffff,
+        #f2f2f2,
+        #e6e6e6,
+        #ffffff
+    );
+
+    background-size: 300% 100%;
+
+    color: #111 !important;
+
+    box-shadow:
+        0 0 15px rgba(255,255,255,0.6),
+        0 0 30px rgba(255,255,255,0.3);
+
+    transform: translateY(-2px);
+    border: 1px solid #272727;
+}
+
+/* Movimento do gradiente */
+@keyframes gradientMove {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+a{
+    color: #fbb001;
+    text-decoration: underline;
+}

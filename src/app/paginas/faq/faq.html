@@ -1,0 +1,28 @@
+<app-navbar></app-navbar>
+<div class="uk-section " style="background-color: #fafafa;">
+    <div class="uk-container">
+        <div class="conteudo">
+            <div class="uk-flex uk-flex-middle uk-flex-column uk-text-center">
+                <div>
+                    <h2 class="title">Perguntas frenquentes</h2>
+                </div>
+                <div>
+                    <ul class="uk-subnav uk-subnav-pill" uk-switcher="animation: uk-animation-fade">
+                        <li><a href="#">Empresas</a></li>
+                        <li><a href="#">Individual</a></li>
+                    </ul>
+                    <div class="uk-switcher uk-text-left uk-margin">
+                        <div >
+                            <app-faq-empresa></app-faq-empresa>
+                        </div>
+                        <div>
+                            <app-faq-individuo></app-faq-individuo>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+</div>
+<app-footer></app-footer>
