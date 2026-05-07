@@ -4,6 +4,12 @@ p{
     color: #272727;
 }
 
+.copyright{
+    font-size: .9rem;
+    color: #272727;
+    font-family: 'ubuntu', sans-serif;
+}
+
 @media (min-width: 344px) and (max-width: 768px){
     .uk-container-large{
         text-align: center !important;
