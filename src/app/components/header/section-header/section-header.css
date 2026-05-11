@@ -147,3 +147,33 @@ h5{
     font-family: 'sora', sans-serif;
     font-weight: 500;
 }
+
+
+@media (min-width: 768px) and (max-width: 991px) {
+    .uk-slideshow, .uk-slideshow-items, .uk-slideshow-items li {
+        height: 400px !important;
+    }
+}
+
+@media (min-width: 1024px) and (max-width: 1200px) {
+    .uk-slideshow, .uk-slideshow-items, .uk-slideshow-items li {
+        height: 400px !important;
+    }
+
+    .title {
+        font-size: 2rem !important  ;
+    }
+}
+
+@media (max-width: 767px) {
+    .uk-slideshow, .uk-slideshow-items, .uk-slideshow-items li {
+        height: 400px !important;
+    }
+    .title {
+        font-size: 1.8rem;
+    }
+
+    .uk-panel {
+        max-width: 90%;
+    }
+}

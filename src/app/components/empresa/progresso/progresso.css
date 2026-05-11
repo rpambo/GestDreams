@@ -34,3 +34,13 @@
 .destaque{
     background-color: #fbb001;
 }
+
+@media (min-width: 344px) and (max-width: 768px) {
+    .description{
+        text-align: center !important;
+    }
+    
+    .description::after{
+        margin: 20px auto 0 auto !important;
+    }
+}

@@ -3,7 +3,6 @@
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center top left;
-    border-radius: 10px;
     height: 250px;
     position: relative;
     overflow: hidden;
@@ -123,4 +122,36 @@
     100% {
         background-position: 0% 50%;
     }
+}
+
+
+@media (min-width: 1024px) and (max-width: 1200px){
+    .back{
+        background-attachment: scroll;
+        height: 350px;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+    .back{
+        background-attachment: scroll;
+    }
+
+    .title{
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 767px) {
+    .back{
+        background-attachment: scroll;
+    }
+
+    .title{
+        font-size: 1.2rem;
+    }
+
+    .desc{
+        font-size: 0.9rem;
+    }  
 }

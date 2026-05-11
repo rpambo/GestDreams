@@ -108,4 +108,7 @@ img{
     .conteudo{
         text-align: center;
     }
+    .img{
+        width: 100% !important;
+    }
 }

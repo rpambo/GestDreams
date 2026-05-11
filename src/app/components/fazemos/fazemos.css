@@ -211,3 +211,48 @@ img{
     background-position: 0% 50%;
   }
 }
+
+@media (min-width: 344px) and (max-width: 767px) {
+    .uk-container{
+        text-align: center;
+    }
+     .flip-card-back p{
+        font-size: 0.9rem;
+    }
+    .flip-card-front img{
+        height: 150px;
+    }
+    .flip-card{
+        min-height: 250px;
+    }
+
+    .card{
+        margin-bottom: 20px;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+    .flip-card-front img{
+        height: 150px;
+    }
+
+    .flip-card{
+        min-height: 250px;
+    } 
+    
+    .flip-card-back p{
+        font-size: 0.9rem;
+    }
+
+    .purple-button{
+        font-size: 1rem !important;
+    }
+
+    .purple-button:hover {
+        font-size: 1rem !important;
+    }
+
+    .card{
+        margin-bottom: 20px;
+    }
+}

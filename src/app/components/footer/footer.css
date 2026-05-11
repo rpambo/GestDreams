@@ -11,13 +11,28 @@ p{
 }
 
 @media (min-width: 344px) and (max-width: 768px){
+
     .uk-container-large{
         text-align: center !important;
     }
+
     .uk-nav{
-        display: inline-block;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 0;
     }
-    .uk-nav li {
+
+    .uk-nav li{
+        display: flex;
+        justify-content: center;
+        align-items: center;
         text-align: center;
+        width: 100%;
+    }
+
+    .uk-nav li a{
+        font-size: 1rem !important;
+        margin: 0;
     }
 }

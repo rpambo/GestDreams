@@ -44,3 +44,13 @@ span[uk-accordion-icon] {
     top: 50%;
     transform: translateY(-50%);
 }
+
+
+@media (max-width: 768px) {
+    .uk-container{
+        text-align: center !important;
+    }
+    .uk-heading-medium {
+        font-size: 1.5rem;
+    }
+}

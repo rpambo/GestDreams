@@ -24,3 +24,17 @@ p{
     font-weight: 600;
     font-size: 1.2rem;
 }
+
+@media (max-width: 768px) {
+    .container {
+        text-align: center !important;
+    }
+
+    .title {
+        margin-top: 20px !important;
+    }
+
+    .founder{
+        margin-top: 10px !important;
+    }
+}

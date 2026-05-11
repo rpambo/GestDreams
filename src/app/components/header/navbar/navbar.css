@@ -113,8 +113,18 @@ hr{
   visibility: visible;
 }
 
-@media (min-width:344px) and (max-width: 768px) {
+@media (min-width: 1024px) and (max-width: 1200px) {
+  .uk-logo{
+    width: 180px !important;
+  }
+}
+
+@media (min-width:344px) and (max-width: 767px){
   .uk-logo{
     width: 160px !important;
+  }
+
+  .uk-purple-button{
+    font-size: 0.5rem !important;
   }
 }

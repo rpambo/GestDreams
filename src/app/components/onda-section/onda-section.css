@@ -88,3 +88,13 @@ p{
     background-position: 0% 50%;
   }
 }
+
+
+@media (min-width: 344px) and (max-width: 767px) {
+  .uk-container{
+    text-align: center;
+  }
+  .onda-text{
+    font-size: 50px !important;
+  }
+}
