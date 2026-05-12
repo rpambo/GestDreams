@@ -7,6 +7,24 @@
   color: #272727;
 }
 
+.active-link a {
+  color: #7B2CBF !important;
+  font-weight: 600;
+  position: relative;
+}
+
+/* Linha animada opcional */
+.active-link a::after {
+  content: "";
+  position: absolute;
+  left: 15px;
+  right: 15px;
+  bottom: 12px;
+  height: 2px;
+  background-color: #7B2CBF;
+  border-radius: 10px;
+}
+
 .uk-navbar-container {
   background-color: white;
 }   

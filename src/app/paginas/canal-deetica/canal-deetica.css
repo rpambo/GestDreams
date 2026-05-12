@@ -44,3 +44,15 @@
 p{
     margin: 0;
 }
+
+@media (max-width: 768px) {
+    .conteudo {
+        text-align: center !important;
+        width: 100% !important;
+    }
+
+    .title {
+        text-align: center !important;
+    }
+
+}

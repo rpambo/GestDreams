@@ -10,7 +10,7 @@ p{
     font-family: 'ubuntu', sans-serif;
 }
 
-@media (min-width: 344px) and (max-width: 768px){
+@media (min-width: 344px) and (max-width: 767px){
 
     .uk-container-large{
         text-align: center !important;

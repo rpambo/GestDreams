@@ -237,3 +237,46 @@ input::placeholder, textarea::placeholder{
     color: #fbb001;
     background-color: transparent;
 }
+
+
+@media (max-width: 768px) {
+    .title{
+        font-size: 1.8rem;
+    }
+
+    .desc{
+        font-size: 1rem;
+    }
+
+    label {
+        font-size: .7rem;
+    }
+}
+
+@media (min-width: 768px) and ( max-width: 1024px) {
+    label {
+        font-size: .7rem;
+    }
+}
+
+@media (min-width: 344px) and (max-width: 768px) {
+    .social-icons{
+        justify-content: center !important;
+    }
+
+    .conteudo::after{
+        margin: 20px auto 0 auto !important;
+    }
+
+    .uk-container {
+        text-align: center !important;
+    }
+
+    label{
+        text-align: left !important;
+    }
+
+    .container-icon{
+        margin: 20px auto 0 auto !important;
+    }
+}

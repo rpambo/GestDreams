@@ -9,12 +9,14 @@
     color: #555;
     margin-top: 10px;
 }
+
 .uk-text-small {
     font-family: 'ubuntu', sans-serif;
     font-size: 0.9rem;
     color: #777;
     margin-top: 5px;
 }
+
 .uk-accordion-title {
     font-family: 'sora', sans-serif;
     font-size: 1rem;
@@ -43,4 +45,13 @@ span[uk-accordion-icon] {
     right: 20px;
     top: 50%;
     transform: translateY(-50%);
+}
+
+@media (max-width: 768px) {
+    .uk-container{
+        text-align: center !important;
+    }
+    .uk-heading-medium {
+        font-size: 1.5rem;
+    }
 }

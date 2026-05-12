@@ -1,1 +1,11 @@
+<!-- Loader -->
+ <div *ngIf="loading.isLoading()" class="global-loader">
+  <div class="loader-content">
+    <div class="circle-rotate">
+        <h2 class="loader-text">GestDreams</h2>
+      <div class="spinner-circle"></div>
+    </div>
+  </div>
+</div>
+
 <router-outlet />

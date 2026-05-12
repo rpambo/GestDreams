@@ -1,3 +1,32 @@
 body {
   font-family: 'Sora', 'Ubuntu', sans-serif;
 }
+
+/* Firefox */
+html {
+  scrollbar-width: auto;
+  scrollbar-color: #7B2CBF #dcdcdc;
+}
+
+/* Chrome / Edge / Opera */
+::-webkit-scrollbar {
+  width: 28px !important; /* grossura */
+}
+
+::-webkit-scrollbar-track {
+  background: #dcdcdc;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #7B2CBF;
+
+  /* quadrada */
+  border-radius: 0 !important;
+
+  /* opcional */
+  border: 2px solid #dcdcdc;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #7B2CBF;
+}
