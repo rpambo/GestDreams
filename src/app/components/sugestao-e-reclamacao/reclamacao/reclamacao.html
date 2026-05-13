@@ -1,52 +1,194 @@
 <div class="uk-section uk-padding-remove">
-    <div class="uk-container">
-        <div class="conteudo">
-            <p class="desc">Encontrei um problema ou gostaria de reportar algo? Por favor, nos informe detalhes para que possamos melhorar.</p>
-            <form>
+  <div class="uk-container">
 
-            <div >
-                <label for="area">Sobre o que é a reclamação?</label>
-                <select class="uk-select" id="area">
-                    <option value="">Selecione</option>
-                    <option value="site">Site</option>
-                    <option value="atendimento">Atendimento</option>
-                    <option value="programas">Programas</option>
-                    <option value="outro">Outro</option>
-                </select>
-            </div>
+    <div class="conteudo">
 
-            <div class="uk-margin">
-                <label for="email">Email (opcional)</label>
-                <input class="uk-input" type="email" id="email" placeholder="Para receber resposta, se desejar">
-            </div>
+      <p class="desc">
+        Encontrei um problema ou gostaria de reportar algo? Por favor, nos informe detalhes.
+      </p>
 
-            <div class="uk-margin">
-                <label for="mensagem">Descreva o problema</label>
-                <textarea 
-                    class="uk-textarea" 
-                    id="mensagem" 
-                    rows="5"
-                    placeholder="Explique o que aconteceu, quando ocorreu e o que podemos melhorar..."></textarea>
-            </div>
+      <form [formGroup]="applyForm" (ngSubmit)="submiteForm()">
 
-            <div class="uk-margin">
-                <label>
-                    <input class="uk-checkbox" type="checkbox" required>
-                    Aceito a política de privacidade
-                </label>
-            </div>
+        <!-- AREA -->
+        <div class="uk-margin">
 
-            <p class="privicy-note">
-                Seus dados serão tratados com confidencialidade, conforme a Política de Privacidade da GestDreams.
-            </p>
+          <label class="required" for="area">Sobre o que é a reclamação?</label>
 
-            <div>
-                <button class="uk-button uk-button-danger">
-                    Enviar reclamação
-                </button>
-            </div>
+          <select
+            class="uk-select"
+            id="area"
+            formControlName="area"
 
-        </form>
+            [ngStyle]="{
+              'border':
+              applyForm.get('area')?.invalid &&
+              (applyForm.get('area')?.dirty ||
+               applyForm.get('area')?.touched ||
+               isSumbit)
+              ? '2px solid #f0506e'
+              : '2px solid #d1d1d1'
+            }"
+          >
+            <option value="">Selecione</option>
+            <option value="Site">Site</option>
+            <option value="Atendimento">Atendimento</option>
+            <option value="Programas">Programas</option>
+            <option value="outro">Outro</option>
+          </select>
+
+          <div class="erroMensage" *ngIf="
+            applyForm.get('area')?.invalid &&
+            (applyForm.get('area')?.dirty ||
+             applyForm.get('area')?.touched ||
+             isSumbit)
+          ">
+            Selecione uma área.
+          </div>
+
         </div>
+
+        <!-- OUTRO CAMPO -->
+<div class="uk-margin" *ngIf="showOutro">
+
+  <label for="outro" class="required">Especifique</label>
+
+  <input
+    class="uk-input"
+    type="text"
+    id="outro"
+    formControlName="outro"
+    placeholder="Descreva o problema"
+
+    [ngStyle]="{
+              'border':
+              applyForm.get('outro')?.invalid &&
+              (applyForm.get('outro')?.dirty ||
+               applyForm.get('outro')?.touched ||
+               isSumbit)
+              ? '2px solid #f0506e'
+              : '2px solid #d1d1d1'
+            }"
+          >
+
+  <div class="erroMensage" *ngIf="applyForm.get('outro')?.invalid && isSumbit">
+    Campo obrigatório quando seleciona "Outro"
+  </div>
+
+</div>
+
+        <!-- EMAIL (OPCIONAL) -->
+        <div class="uk-margin">
+
+          <label for="email">Email (opcional)</label>
+
+          <input
+            class="uk-input"
+            type="email"
+            id="email"
+            formControlName="email"
+            placeholder="Para resposta se desejar"
+
+            [ngStyle]="{
+              'border':
+              applyForm.get('email')?.invalid &&
+              (applyForm.get('email')?.dirty ||
+               applyForm.get('email')?.touched)
+              ? '2px solid #f0506e'
+              : '2px solid #d1d1d1'
+            }"
+          >
+
+          <div class="erroMensage" *ngIf="
+            applyForm.get('email')?.invalid &&
+            (applyForm.get('email')?.dirty ||
+             applyForm.get('email')?.touched)
+          ">
+            Email inválido.
+          </div>
+
+        </div>
+
+        <!-- MENSAGEM -->
+        <div class="uk-margin">
+
+          <label class="required" for="mensagem">Descreva o problema</label>
+
+          <textarea
+            class="uk-textarea"
+            id="mensagem"
+            rows="5"
+            formControlName="mensagem"
+            placeholder="Explique o que aconteceu..."
+            
+            [ngStyle]="{
+              'border':
+              applyForm.get('mensagem')?.invalid &&
+              (applyForm.get('mensagem')?.dirty ||
+               applyForm.get('mensagem')?.touched ||
+               isSumbit)
+              ? '2px solid #f0506e'
+              : '2px solid #d1d1d1'
+            }"
+          ></textarea>
+
+          <div class="erroMensage" *ngIf="
+            applyForm.get('mensagem')?.invalid &&
+            (applyForm.get('mensagem')?.dirty ||
+             applyForm.get('mensagem')?.touched ||
+             isSumbit)
+          ">
+            A mensagem deve ter pelo menos 10 caracteres.
+          </div>
+
+        </div>
+
+        <!-- CHECKBOX -->
+        <div class="uk-margin">
+
+          <label>
+            <input
+              class="uk-checkbox"
+              type="checkbox"
+              formControlName="aceite" [ngStyle]="{
+                            'border':
+                            applyForm.get('aceite')?.invalid &&
+                            (
+                                applyForm.get('aceite')?.dirty ||
+                                applyForm.get('aceite')?.touched ||
+                                isSumbit
+                            )
+                            ? '2px solid #f0506e'
+                            : '2px solid #d1d1d1'
+                        }">
+            Aceito a política de privacidade
+          </label>
+
+          <div class="erroMensage" *ngIf="
+            applyForm.get('aceite')?.invalid &&
+            (applyForm.get('aceite')?.touched || isSumbit)
+          ">
+            Precisa aceitar a política.
+          </div>
+
+        </div>
+
+        <!-- BOTÃO -->
+        <div>
+
+          <button
+            type="submit"
+            class="uk-button uk-button-danger"
+            [disabled]="isLoading"
+          >
+            <span *ngIf="!isLoading">Enviar reclamação</span>
+            <span *ngIf="isLoading">Enviando...</span>
+          </button>
+
+        </div>
+
+      </form>
+
     </div>
+
+  </div>
 </div>

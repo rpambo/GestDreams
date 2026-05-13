@@ -17,10 +17,24 @@ label{
     font-weight: 600;
     font-size: .8rem;
 }
-label::after{
-    content: '*';
+
+.required::after{
+    content: ' *';
     color: red;
 }
+
+.spinner {
+  border: 4px solid rgba(255,255,255,0.3);
+  border-top: 4px solid #dd9b02;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  animation: spin 1s linear infinite;
+  display: inline-block;
+  margin-left: 8px; /* distância do botão */
+  vertical-align: middle;
+}
+
 input, select, textarea{
     width: 100%;
     padding: 10px;

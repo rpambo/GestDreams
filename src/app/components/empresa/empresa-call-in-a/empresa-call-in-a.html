@@ -10,50 +10,58 @@
             </div>
             <div>
                 <div >
-                    <form>
+                    <form [formGroup]="applyForm" (ngSubmit)="submiteForm()">
                         <div class="uk-margin">
                             <label for="nome-completo">Nome completo</label>
-                            <input class="uk-input" type="text" id="nome-completo" >
+                            <input class="uk-input"  [ngStyle]="{'border': applyForm.get('name')?.invalid && (applyForm.get('name')?.dirty || applyForm.get('name')?.touched || isSumbit) ? '2px solid #f0506e' : '2px solid #d1d1d1'}" class="uk-input uk-form-width-1-1 uk-form-large" formControlName="name" type="text" id="nome-completo" >
+                            <div [class.erroMensage]="applyForm.get('name')?.invalid && applyForm.get('name')?.dirty || applyForm.get('name')?.touched">O nome completo é obrigatório.</div>
                         </div>
                         <div class="uk-flex uk-gap-small uk-child-width-1-2@s uk-grid-small" >
                             <div >
                                 <label for="email-contato">Email corporativo</label>
-                                <input class="uk-input" type="email" id="email-contato" >
+                                <input class="uk-input"  [ngStyle]="{'border': applyForm.get('email')?.invalid && (applyForm.get('email')?.dirty || applyForm.get('email')?.touched || isSumbit) ? '2px solid #f0506e' : '2px solid #d1d1d1'}" class="uk-input uk-form-width-1-1 uk-form-large" formControlName="email" type="email" id="email-contato" >
+                                <div [class.erroMensage]="applyForm.get('email')?.invalid && applyForm.get('email')?.dirty || applyForm.get('email')?.touched">O email é obrigatório e deve ser válido.</div>
                             </div>
                             <div>
                                 <label for="telefone">Digite o seu WhatsApp</label>
-                                <input class="uk-input" type="text" id="telefone">
+                                <input class="uk-input"  [ngStyle]="{'border': applyForm.get('telefone')?.invalid && (applyForm.get('telefone')?.dirty || applyForm.get('telefone')?.touched || isSumbit) ? '2px solid #f0506e' : '2px solid #d1d1d1'}" class="uk-input uk-form-width-1-1 uk-form-large" formControlName="telefone" type="text" id="telefone">
+                                <div [class.erroMensage]="applyForm.get('telefone')?.invalid && applyForm.get('telefone')?.dirty || applyForm.get('telefone')?.touched">O telefone é obrigatório.</div>
                             </div>
                         </div>
                         <div class="uk-margin">
                             <label for="nome-empresa">Nome da empresa</label>
-                            <input class="uk-input" type="text" id="nome-empresa" >
+                            <input class="uk-input"  [ngStyle]="{'border': applyForm.get('empresa')?.invalid && (applyForm.get('empresa')?.dirty || applyForm.get('empresa')?.touched || isSumbit) ? '2px solid #f0506e' : '2px solid #d1d1d1'}" class="uk-input uk-form-width-1-1 uk-form-large" formControlName="empresa" type="text" id="nome-empresa" >
+                            <div [class.erroMensage]="applyForm.get('empresa')?.invalid && applyForm.get('empresa')?.dirty || applyForm.get('empresa')?.touched">O nome da empresa é obrigatório.</div>
                         </div>
                         <div class="uk-margin">
                             <label for="cargo">Seu cargo</label>
-                            <input class="uk-input" type="text" id="cargo" >
+                            <input class="uk-input"  [ngStyle]="{'border': applyForm.get('cargo')?.invalid && (applyForm.get('cargo')?.dirty || applyForm.get('cargo')?.touched || isSumbit) ? '2px solid #f0506e' : '2px solid #d1d1d1'}" class="uk-input uk-form-width-1-1 uk-form-large" formControlName="cargo" type="text" id="cargo" >
+                            <div [class.erroMensage]="applyForm.get('cargo')?.invalid && applyForm.get('cargo')?.dirty || applyForm.get('cargo')?.touched">O cargo é obrigatório.</div>
                         </div>
                         <div class="uk-margin">
                             <label for="funcionarios">Quantos funcionários tem a sua empresa?</label>
-                            <select class="uk-select" id="funcionarios">
+                            <select class="uk-select" [ngStyle]="{'border': applyForm.get('funcionarios')?.invalid && (applyForm.get('funcionarios')?.dirty || applyForm.get('funcionarios')?.touched || isSumbit) ? '2px solid #f0506e' : '2px solid #d1d1d1'}" formControlName="funcionarios" id="funcionarios">
                                 <option value=""></option>
                                 <option value="Nao-possui-funcionario">Não possui funcionário</option>
-                                <option value="1-5">2-10</option>
-                                <option value="6-20">11-79</option>
-                                <option value="21-100">80-300</option>
-                                <option value="100+">301-1.000</option>
-                                <option value="1000+">1.001-5.000</option>
-                                <option value="5000+">5.001-10.000</option>
-                                <option value="10000+">Acima 10.000</option>
+                                <option value="1-10">1-10</option>
+                                <option value="11-50">11-50</option>
+                                <option value="51-200">51-200</option>
+                                <option value="201-500">201-500</option>
+                                <option value="501-1000">501-1000</option>
+                                <option value="1001-5000">1001-5000</option>
+                                <option value="5001-10000">5001-10000</option>
+                                <option value="10001+">10001+</option>
                             </select>
+                            <div [class.erroMensage]="applyForm.get('funcionarios')?.invalid && applyForm.get('funcionarios')?.dirty || applyForm.get('funcionarios')?.touched">A quantidade de funcionários é obrigatória.</div>
                         </div>
                         <div class="uk-margin">
                             <label for="mensagem">Conte-nos mais sobre a sua empresa e as necessidades em saúde mental</label>
-                            <textarea class="uk-textarea" id="mensagem" rows="5" ></textarea>
+                            <textarea class="uk-textarea" [ngStyle]="{'border': applyForm.get('mensagem')?.invalid && (applyForm.get('mensagem')?.dirty || applyForm.get('mensagem')?.touched || isSumbit) ? '2px solid #f0506e' : '2px solid #d1d1d1'}" formControlName="mensagem" id="mensagem" rows="5" ></textarea>
+                            <div [class.erroMensage]="applyForm.get('mensagem')?.invalid && applyForm.get('mensagem')?.dirty || applyForm.get('mensagem')?.touched">A mensagem é obrigatória e deve ter pelo menos 10 caracteres.</div>
                         </div>
                         <div class="uk-margin">
                             <label>
-                                <input class="uk-checkbox" type="checkbox" >
+                                <input class="uk-checkbox" formControlName="aceite" [ngStyle]="{'border': applyForm.get('aceite')?.invalid && (applyForm.get('aceite')?.dirty || applyForm.get('aceite')?.touched || isSumbit) ? '2px solid #f0506e' : '2px solid #d1d1d1'}"  type="checkbox" >
                                 Eu concordo em receber comunicações da GestDreams sobre produtos, serviços e conteúdos.
                             </label>
                         </div>
@@ -62,6 +70,7 @@
                         </p>
                         <div>
                             <button type="submit" class="uk-button uk-button-primary">Agendar conversa</button>
+                            <div *ngIf="isLoading" class="spinner"></div>
                         </div>
                     </form>
                 </div>

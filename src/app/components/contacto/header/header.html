@@ -42,44 +42,279 @@
             </div>
             <div>
                 <div class="uk-card uk-card-default uk-card-body">
-                    <form>
-                    <div class="uk-margin">
-                        <label for="nome">Nome completo</label>
-                        <input class="uk-input" type="text" id="nome" placeholder="Bernardo Silva">
-                    </div>
-                    <div class="uk-margin">
-                        <div class="uk-flex uk-gap-small uk-child-width-1-2@s uk-grid-small uk-grid-match">
-                            <div>
-                                <label for="email">Email corporativo</label>
-                                <input class="uk-input" type="email" id="email" placeholder="exemple@gestdreams.com">
-                            </div>
-                            <div>
-                                <label for="telefone">WhatsApp</label>
-                                <input class="uk-input" type="tel" id="telefone" placeholder="(+244) 912 345 678">
-                            </div>
-                        </div>
-                    </div>
-                    <div class="uk-margin">
-                        <label for="assunto">Assunto</label>
-                        <input class="uk-input" type="text" id="assunto" placeholder="Gostaria de saber mais sobre os serviços de consultoria em saúde mental para empresas.">
-                    </div>
-                    <div class="uk-margin">
-                        <label for="mensagem">Mensagem</label>
-                        <textarea class="uk-textarea" id="mensagem" rows="5" placeholder="Mensagem"></textarea>
-                    </div>
-                    <div class="uk-margin">
-                            <label>
-                                <input class="uk-checkbox" type="checkbox" >
-                                Eu concordo em receber comunicações da GestDreams sobre produtos, serviços e conteúdos.
-                            </label>
-                        </div>
-                        <p class="privicy-note">
-                            Os seus dados pessoais são tratados com confidencialidade, em conformidade com a Lei de Proteção de Dados Pessoais de Angola e a <a href="">Política de Privacidade</a> da GestDreams.
-                        </p>
-                    <div>
-                        <input type="submit" value="Enviar">
-                    </div>
-                </form>
+                    <form [formGroup]="applyForm" (ngSubmit)="submiteForm()">
+
+    <!-- NOME -->
+    <div class="uk-margin">
+        <label for="nome">Nome completo</label>
+
+        <input
+            class="uk-input"
+            type="text"
+            id="nome"
+            formControlName="name"
+            placeholder="Bernardo Silva"
+
+            [ngStyle]="{
+                'border':
+                applyForm.get('name')?.invalid &&
+                (
+                    applyForm.get('name')?.dirty ||
+                    applyForm.get('name')?.touched ||
+                    isSumbit
+                )
+                ? '2px solid #f0506e'
+                : '2px solid #d1d1d1'
+            }"
+        >
+
+        <div
+            class="erroMensage"
+            *ngIf="
+                applyForm.get('name')?.invalid &&
+                (
+                    applyForm.get('name')?.dirty ||
+                    applyForm.get('name')?.touched ||
+                    isSumbit
+                )
+            "
+        >
+            Nome completo obrigatório.
+        </div>
+    </div>
+
+    <!-- EMAIL + TELEFONE -->
+    <div class="uk-margin">
+
+        <div class="uk-flex uk-gap-small uk-child-width-1-2@s uk-grid-small uk-grid-match">
+
+            <!-- EMAIL -->
+            <div>
+
+                <label for="email">Email corporativo</label>
+
+                <input
+                    class="uk-input"
+                    type="email"
+                    id="email"
+                    formControlName="email"
+                    placeholder="exemple@gestdreams.com"
+
+                    [ngStyle]="{
+                        'border':
+                        applyForm.get('email')?.invalid &&
+                        (
+                            applyForm.get('email')?.dirty ||
+                            applyForm.get('email')?.touched ||
+                            isSumbit
+                        )
+                        ? '2px solid #f0506e'
+                        : '2px solid #d1d1d1'
+                    }"
+                >
+
+                <div
+                    class="erroMensage"
+                    *ngIf="
+                        applyForm.get('email')?.invalid &&
+                        (
+                            applyForm.get('email')?.dirty ||
+                            applyForm.get('email')?.touched ||
+                            isSumbit
+                        )
+                    "
+                >
+
+                    <span *ngIf="applyForm.get('email')?.errors?.['required']">
+                        O email é obrigatório.
+                    </span>
+
+                    <span *ngIf="applyForm.get('email')?.errors?.['email']">
+                        Digite um email válido.
+                    </span>
+
+                    <span *ngIf="applyForm.get('email')?.errors?.['invalidCorporateEmail']">
+                        Use um email corporativo.
+                    </span>
+
+                </div>
+
+            </div>
+
+            <!-- TELEFONE -->
+            <div>
+
+                <label for="telefone">WhatsApp</label>
+
+                <input
+                    class="uk-input"
+                    type="tel"
+                    id="telefone"
+                    formControlName="telefone"
+                    placeholder="(+244) 912 345 678"
+
+                    [ngStyle]="{
+                        'border':
+                        applyForm.get('telefone')?.invalid &&
+                        (
+                            applyForm.get('telefone')?.dirty ||
+                            applyForm.get('telefone')?.touched ||
+                            isSumbit
+                        )
+                        ? '2px solid #f0506e'
+                        : '2px solid #d1d1d1'
+                    }"
+                >
+
+                <div
+                    class="erroMensage"
+                    *ngIf="
+                        applyForm.get('telefone')?.invalid &&
+                        (
+                            applyForm.get('telefone')?.dirty ||
+                            applyForm.get('telefone')?.touched ||
+                            isSumbit
+                        )
+                    "
+                >
+                    WhatsApp obrigatório.
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ASSUNTO -->
+    <div class="uk-margin">
+
+        <label for="assunto">Assunto</label>
+
+        <input
+            class="uk-input"
+            type="text"
+            id="assunto"
+            formControlName="assunto"
+            placeholder="Gostaria de saber mais sobre os serviços de consultoria em saúde mental para empresas."
+
+            [ngStyle]="{
+                'border':
+                applyForm.get('assunto')?.invalid &&
+                (
+                    applyForm.get('assunto')?.dirty ||
+                    applyForm.get('assunto')?.touched ||
+                    isSumbit
+                )
+                ? '2px solid #f0506e'
+                : '2px solid #d1d1d1'
+            }"
+        >
+
+        <div
+            class="erroMensage"
+            *ngIf="
+                applyForm.get('assunto')?.invalid &&
+                (
+                    applyForm.get('assunto')?.dirty ||
+                    applyForm.get('assunto')?.touched ||
+                    isSumbit
+                )
+            "
+        >
+            O assunto é obrigatório.
+        </div>
+
+    </div>
+
+    <!-- MENSAGEM -->
+    <div class="uk-margin">
+
+        <label for="mensagem">Mensagem</label>
+
+        <textarea
+            class="uk-textarea"
+            id="mensagem"
+            rows="5"
+            formControlName="mensagem"
+            placeholder="Mensagem"
+
+            [ngStyle]="{
+                'border':
+                applyForm.get('mensagem')?.invalid &&
+                (
+                    applyForm.get('mensagem')?.dirty ||
+                    applyForm.get('mensagem')?.touched ||
+                    isSumbit
+                )
+                ? '2px solid #f0506e'
+                : '2px solid #d1d1d1'
+            }"
+        ></textarea>
+
+        <div
+            class="erroMensage"
+            *ngIf="
+                applyForm.get('mensagem')?.invalid &&
+                (
+                    applyForm.get('mensagem')?.dirty ||
+                    applyForm.get('mensagem')?.touched ||
+                    isSumbit
+                )
+            "
+        >
+            A mensagem deve ter pelo menos 10 caracteres.
+        </div>
+
+    </div>
+
+    <!-- CHECKBOX -->
+    <div class="uk-margin">
+
+        <label>
+
+            <input
+                class="uk-checkbox"
+                type="checkbox"
+                formControlName="aceite"
+                [ngStyle]="{
+                    'border':
+                    applyForm.get('aceite')?.invalid &&
+                    (
+                        applyForm.get('aceite')?.dirty ||
+                        applyForm.get('aceite')?.touched ||
+                        isSumbit
+                    )
+                    ? '2px solid #f0506e'
+                    : '2px solid #d1d1d1'
+                }"
+            >
+
+            Eu concordo em receber comunicações da GestDreams sobre produtos, serviços e conteúdos.
+
+        </label>
+
+    </div>
+
+    <!-- PRIVACY -->
+    <p class="privicy-note">
+        Os seus dados pessoais são tratados com confidencialidade,
+        em conformidade com a Lei de Proteção de Dados Pessoais de Angola
+        e a <a href="">Política de Privacidade</a> da GestDreams.
+    </p>
+
+    <!-- SUBMIT -->
+    <div>
+        <button
+            type="submit"
+            class="uk-button uk-button-primary"
+        >
+            Agendar conversa
+        </button>
+
+    </div>
+
+</form>
                 </div>
             </div>
         </div>

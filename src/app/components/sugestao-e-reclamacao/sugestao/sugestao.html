@@ -1,50 +1,204 @@
 <div class="uk-section uk-padding-remove">
     <div class="uk-container">
+
         <div class="conteudo">
-            <p class="desc">Tem alguma ideia ou sugestão para melhorar nossos serviços ou conteúdos? Queremos ouvir você.</p>
-            <form>
 
-            <div class="uk-margin">
-                <label for="tipo">Tipo de mensagem</label>
-                <select class="uk-select" id="tipo">
-                    <option value="">Selecione</option>
-                    <option value="sugestao">Sugestão</option>
-                    <option value="elogio">Elogio</option>
-                </select>
-            </div>
-
-            <div class="uk-margin">
-                <label for="email">Email (opcional)</label>
-                <input class="uk-input" type="email" id="email" placeholder="Se quiser receber resposta">
-            </div>
-
-            <div class="uk-margin">
-                <label for="mensagem">Mensagem</label>
-                <textarea 
-                    class="uk-textarea" 
-                    id="mensagem" 
-                    rows="5"
-                    placeholder="Descreva sua sugestão ou o problema encontrado..."></textarea>
-            </div>
-
-            <div class="uk-margin">
-                <label>
-                    <input class="uk-checkbox" type="checkbox">
-                    Aceito a política de privacidade
-                </label>
-            </div>
-
-            <p class="privicy-note">
-                Seus dados serão tratados com confidencialidade, conforme a Política de Privacidade da GestDreams.
+            <p class="desc">
+                Tem alguma ideia ou sugestão para melhorar nossos serviços ou conteúdos?
+                Queremos ouvir você.
             </p>
 
-            <div>
-                <button class="uk-button uk-button-danger">
-                    Enviar feedback
-                </button>
-            </div>
+            <form [formGroup]="applyForm" (ngSubmit)="submiteForm()">
 
-        </form>
+                <!-- TIPO -->
+                <div class="uk-margin">
+
+                    <label for="tipo" class="required">Tipo de mensagem</label>
+
+                    <select
+                        class="uk-select"
+                        id="tipo"
+                        formControlName="tipo"
+
+                        [ngStyle]="{
+                            'border':
+                            applyForm.get('tipo')?.invalid &&
+                            (
+                                applyForm.get('tipo')?.dirty ||
+                                applyForm.get('tipo')?.touched ||
+                                isSumbit
+                            )
+                            ? '2px solid #f0506e'
+                            : '2px solid #d1d1d1'
+                        }"
+                    >
+
+                        <option value="">Selecione</option>
+                        <option value="Sugestão">Sugestão</option>
+                        <option value="Elogio">Elogio</option>
+
+                    </select>
+
+                    <div
+                        class="erroMensage"
+                        *ngIf="
+                            applyForm.get('tipo')?.invalid &&
+                            (
+                                applyForm.get('tipo')?.dirty ||
+                                applyForm.get('tipo')?.touched ||
+                                isSumbit
+                            )
+                        "
+                    >
+                        Selecione o tipo de mensagem.
+                    </div>
+
+                </div>
+
+                <!-- EMAIL -->
+                <div class="uk-margin">
+
+                    <label for="email">Email (opcional)</label>
+
+                    <input
+                        class="uk-input"
+                        formControlName="email"
+                        type="email"
+                        id="email"
+                        placeholder="Se quiser receber resposta"
+
+                        [ngStyle]="{
+                            'border':
+                            applyForm.get('email')?.invalid &&
+                            (
+                                applyForm.get('email')?.dirty ||
+                                applyForm.get('email')?.touched
+                            )
+                            ? '2px solid #f0506e'
+                            : '2px solid #d1d1d1'
+                        }"
+                    >
+
+                    <div
+                        class="erroMensage"
+                        *ngIf="
+                            applyForm.get('email')?.invalid &&
+                            (
+                                applyForm.get('email')?.dirty ||
+                                applyForm.get('email')?.touched
+                            )
+                        "
+                    >
+                        Digite um email válido.
+                    </div>
+
+                </div>
+
+                <!-- MENSAGEM -->
+                <div class="uk-margin">
+
+                    <label for="mensagem" class="required">Mensagem</label>
+
+                    <textarea
+                        class="uk-textarea"
+                        id="mensagem"
+                        rows="5"
+                        placeholder="Descreva sua sugestão ou o problema encontrado..."
+                        formControlName="mensagem"
+
+                        [ngStyle]="{
+                            'border':
+                            applyForm.get('mensagem')?.invalid &&
+                            (
+                                applyForm.get('mensagem')?.dirty ||
+                                applyForm.get('mensagem')?.touched ||
+                                isSumbit
+                            )
+                            ? '2px solid #f0506e'
+                            : '2px solid #d1d1d1'
+                        }"
+                    ></textarea>
+
+                    <div
+                        class="erroMensage"
+                        *ngIf="
+                            applyForm.get('mensagem')?.invalid &&
+                            (
+                                applyForm.get('mensagem')?.dirty ||
+                                applyForm.get('mensagem')?.touched ||
+                                isSumbit
+                            )
+                        "
+                    >
+                        A mensagem deve ter pelo menos 10 caracteres.
+                    </div>
+
+                </div>
+
+                <!-- CHECKBOX -->
+                <div class="uk-margin">
+
+                    <label>
+
+                        <input
+                            class="uk-checkbox"
+                            type="checkbox"
+                            formControlName="aceite"
+                            [ngStyle]="{
+                            'border':
+                            applyForm.get('aceite')?.invalid &&
+                            (
+                                applyForm.get('aceite')?.dirty ||
+                                applyForm.get('aceite')?.touched ||
+                                isSumbit
+                            )
+                            ? '2px solid #f0506e'
+                            : '2px solid #d1d1d1'
+                        }"
+                        >
+
+                        Aceito a política de privacidade
+
+                    </label>
+
+                    <div
+                        class="erroMensage"
+                        *ngIf="
+                            applyForm.get('aceite')?.invalid &&
+                            (
+                                applyForm.get('aceite')?.touched ||
+                                isSumbit
+                            )
+                        "
+                    >
+                        Precisa aceitar a política de privacidade.
+                    </div>
+
+                </div>
+
+                <!-- PRIVACY -->
+                <p class="privicy-note">
+                    Seus dados serão tratados com confidencialidade,
+                    conforme a Política de Privacidade da GestDreams.
+                </p>
+
+                <!-- BUTTON -->
+                <div>
+
+                    <button
+                        type="submit"
+                        class="uk-button uk-button-danger"
+                        
+                    >
+                    Enviar sugestão
+                    </button>
+                    <div *ngIf="isLoading" class="spinner"></div>
+
+                </div>
+
+            </form>
+
         </div>
+
     </div>
 </div>

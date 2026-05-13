@@ -35,39 +35,6 @@ p{
     line-height: 1.6;
 }
 
-input, textarea{
-    width: 100%;
-    padding: 12px 14px;
-
-    border: 1px solid rgba(123, 44, 191, 0.6);
-    border-radius: 10px;
-
-    font-family: 'Ubuntu', sans-serif;
-
-    background: rgba(17, 17, 17, 0.35);
-    color: #fff;
-
-    outline: none;
-    transition: all 0.3s ease;
-}
-
-/* focus mais elegante */
-input:focus, textarea:focus{
-    border: 1px solid #C77DFF;
-    box-shadow: 0 0 12px rgba(199, 125, 255, 0.4);
-    background: rgba(17, 17, 17, 0.55);
-}
-
-/* placeholder mais suave */
-input::placeholder, textarea::placeholder{
-    color: rgba(255, 255, 255, 0.6);
-}
-
-/* textarea mais confortável */
-textarea{
-    min-height: 120px;
-    resize: vertical;
-}
 
 h2{
     font-family: 'Sora', sans-serif;
@@ -194,15 +161,6 @@ label::after{
     color: #1f1f1f;
 }
 
-.uk-checkbox{
-    width: auto;
-    margin-right: 10px;
-}
-
-.uk-checkbox:checked{
-    background-color: #6B4FA0;
-    border-color: #6B4FA0;
-}
 
 .privicy-note{
     color: #fff;
