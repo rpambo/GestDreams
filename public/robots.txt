@@ -31,4 +31,4 @@ Sitemap: https://gestdreams.com/sitemap.xml
 Cache-control: max-age=86400
 
 # Especificar o servidor preferido
-# Host: https://gestdreams.com.dev
+# Host: https://gestdreams.com

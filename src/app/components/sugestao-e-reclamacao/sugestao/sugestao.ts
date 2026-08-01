@@ -1,5 +1,4 @@
 import { CommonModule } from '@angular/common';
-import { HttpClient } from '@angular/common/http';
 import { Component } from '@angular/core';
 import {
   FormBuilder,
@@ -9,6 +8,7 @@ import {
 } from '@angular/forms';
 
 import Swal from 'sweetalert2';
+import { SugestaoService } from '../../../services/sugestao.service';
 
 @Component({
   selector: 'app-sugestao',
@@ -25,8 +25,6 @@ export class Sugestao {
   isLoading = false;
   hasMaliciousContent = false;
 
-  private apiUrl = 'https://teu-backend.com/api/sugestao';
-
   private allowedSugestao = [
     'Sugestão',
     'Elogio'
@@ -34,7 +32,7 @@ export class Sugestao {
 
   constructor(
     private fb: FormBuilder,
-    private http: HttpClient
+    private sugestaoService: SugestaoService
   ) {
 
     this.applyForm = this.fb.group({
@@ -149,7 +147,7 @@ export class Sugestao {
     this.isLoading = true;
 
     // BACKEND
-    this.http.post(this.apiUrl, cleanData).subscribe({
+    this.sugestaoService.enviarFormulario(cleanData).subscribe({
 
       next: () => {
 

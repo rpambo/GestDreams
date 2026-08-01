@@ -1,5 +1,4 @@
 import { CommonModule } from '@angular/common';
-import { HttpClient } from '@angular/common/http';
 import { Component } from '@angular/core';
 
 import {
@@ -10,6 +9,7 @@ import {
 } from '@angular/forms';
 
 import Swal from 'sweetalert2';
+import { ContactoService } from '../../../services/contacto.service';
 
 @Component({
   selector: 'app-header',
@@ -29,12 +29,9 @@ export class Header {
   isLoading = false;
   hasMaliciousContent = false;
 
-  // 🔴 TROCA PELA TUA API
-  private apiUrl = 'https://teu-backend.com/api/contacto';
-
   constructor(
     private formBuilder: FormBuilder,
-    private http: HttpClient
+    private contatoService: ContactoService
   ) {
 
     this.applyForm = this.formBuilder.group({
@@ -204,7 +201,7 @@ export class Header {
     // =========================
     // BACKEND
     // =========================
-    this.http.post(this.apiUrl, cleanData).subscribe({
+    this.contatoService.enviarFormulario(cleanData).subscribe({
 
       next: () => {
 
@@ -237,7 +234,6 @@ export class Header {
       }
 
     });
-
   }
 
 }

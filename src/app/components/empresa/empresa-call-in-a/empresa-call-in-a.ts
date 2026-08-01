@@ -1,5 +1,4 @@
 import { CommonModule } from '@angular/common';
-import { HttpClient } from '@angular/common/http';
 import { Component } from '@angular/core';
 import {
   FormBuilder,
@@ -9,6 +8,7 @@ import {
 } from '@angular/forms';
 
 import Swal from 'sweetalert2';
+import { EmpresaService } from '../../../services/empresa.service';
 
 @Component({
   selector: 'app-empresa-call-in-a',
@@ -17,6 +17,7 @@ import Swal from 'sweetalert2';
   templateUrl: './empresa-call-in-a.html',
   styleUrl: './empresa-call-in-a.css',
 })
+
 export class EmpresaCallInA {
 
   applyForm: FormGroup;
@@ -24,9 +25,6 @@ export class EmpresaCallInA {
   isSumbit = false;
   hasMaliciousContent = false;
   isLoading = false;
-
-  // 🔴 TROCA PELA TUA API
-  private apiUrl = 'https://teu-backend.com/api/empresa';
 
   // =========================
   // FUNCIONÁRIOS VÁLIDOS
@@ -44,7 +42,7 @@ export class EmpresaCallInA {
 
   constructor(
     private formBuilder: FormBuilder,
-    private http: HttpClient
+    private empresaService: EmpresaService
   ) {
 
     this.applyForm = this.formBuilder.group({
@@ -246,7 +244,7 @@ export class EmpresaCallInA {
     // =========================
     // BACKEND CALL
     // =========================
-    this.http.post(this.apiUrl, cleanData).subscribe({
+    this.empresaService.enviarFormulario(cleanData).subscribe({
 
       next: () => {
 

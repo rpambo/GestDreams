@@ -1,5 +1,4 @@
 import { CommonModule } from '@angular/common';
-import { HttpClient } from '@angular/common/http';
 import { Component } from '@angular/core';
 import {
   FormBuilder,
@@ -9,6 +8,7 @@ import {
 } from '@angular/forms';
 
 import Swal from 'sweetalert2';
+import { ReclamacaoService } from '../../../services/reclamacao.service';
 
 @Component({
   selector: 'app-reclamacao',
@@ -27,8 +27,6 @@ export class Reclamacao {
 
   showOutro = false;
 
-  private apiUrl = 'https://teu-backend.com/api/reclamacao';
-
   private allowedArea = [
     'Site',
     'Atendimento',
@@ -38,7 +36,7 @@ export class Reclamacao {
 
   constructor(
     private fb: FormBuilder,
-    private http: HttpClient
+    private reclamacaoService: ReclamacaoService
   ) {
 
     this.applyForm = this.fb.group({
@@ -151,7 +149,7 @@ export class Reclamacao {
 
     this.isLoading = true;
 
-    this.http.post(this.apiUrl, cleanData).subscribe({
+    this.reclamacaoService.enviarFormulario(cleanData).subscribe({
 
       next: () => {
 
